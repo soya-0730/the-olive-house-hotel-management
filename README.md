@@ -1,6 +1,6 @@
-# Hotel Management Website
+# The Olive House – Hotel Management System
 
-A learning-focused full-stack hotel management application built with React, Node.js, Express and MongoDB.
+A full-stack hotel management application built using React.js, Node.js, Express.js and MongoDB.
 
 ## Features
 
