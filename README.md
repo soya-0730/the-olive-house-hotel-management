@@ -11,7 +11,7 @@ A full-stack hotel management application built using React.js, Node.js, Express
 - View bookings and cancel a booking
 - Store rooms, customers and bookings in MongoDB
 
-> This is a learning/demo application. It does not include authentication, payment processing, production-grade security, or hotel tax/invoice workflows. Do not use it for real customer data without adding those protections.
+> The Olive House is a learning-focused hotel management application developed to demonstrate full-stack development skills.The current version supports room management, customer records, booking creation, availability checking and booking cancellation.Authentication, online payments, invoicing and advanced security features are planned improvements for future version.
 
 ## Requirements
 
